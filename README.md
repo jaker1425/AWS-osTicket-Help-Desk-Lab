@@ -51,7 +51,7 @@ The server and ticketing system were deployed and operated in a real AWS environ
 | Network Support | Wi-Fi, Ethernet, VPN and DNS issues | 4 |
 | Sys Admin | Folder permissions, onboarding, file server and suspicious login | 4 |
 
-[View representative ticket examples](tickets/)
+[View representative ticket examples](tickets_examples/)
 
 ## Problems I Hit
 
@@ -69,4 +69,4 @@ For a production deployment, I would configure HTTPS, strengthen user authentica
 
 - [Full project write-up](AWS_osTicket_Lab_Writeup.pdf)
 - [Screenshots](screenshots/)
-- [Sample ticket threads](tickets/)
+- [Sample ticket threads](tickets_examples/)
